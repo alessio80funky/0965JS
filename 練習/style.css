@@ -1,7 +1,15 @@
-
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 body{
-    background-color: #760FBD;
+   /* background-color: #760FBD;*/
+    background-image: 
+    linear-gradient(to right, rgba(255,255,255,0), #fff),
+    url(../html-Css①/neko.jpeg);
+    background-repeat:repeat;
 }
 
 h1{
@@ -16,4 +24,13 @@ p{
 
 .highlight{
      background-color: #bd97e6;
+}
+
+.card{
+    margin: 0 auto;
+    width: 400px;
+    padding: 80px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 14px rgba(0,0,0,1);
 }
