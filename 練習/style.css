@@ -1,0 +1,19 @@
+
+
+body{
+    background-color: #760FBD;
+}
+
+h1{
+    color: rgb(225, 200, 236);
+}
+
+p{
+    color: rgb(250, 195, 195);
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.highlight{
+     background-color: #bd97e6;
+}

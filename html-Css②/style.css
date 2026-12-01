@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 要素セレクタ */
+
+body {
+
+ background-color: #dae5ef;  /* 背景色 */
+}
+
+h3{
+    color: goldenrod;
+}
+
+h1{
+    color: rgba(134, 51, 172, 0.295);
+
+}
+
+
+
+/* Classセレクタ */
+
+.text{
+    color: red;
+    font-size: 30px;
+}
+
+.text-style{
+    color: blue;
+    font-size: 30px;      /* 大きさ */
+    font-weight: bold;     /* 太さ */
+    text-align: center;         /* そろえ: left / center / right */
+    line-height: 1.8;           /* 行の高さ */
+    text-decoration: underline; /* 下線 */
+    font-family: 'Times New Roman', Times, serif;    /* 書体 */
+}
+
+.card{
+  background-color: #f0f0f0; /* 背景色 */
+  width: 300px; /* 幅 */
+  padding: 40px;             /* 内側の余白(全方向) */
+  margin: 100px 10px 10px 100px;            /* 2つの場合上下10px 左右0 */
+  /*border: 2px dotted #cd25eb;*/ /* 太さ 種類 色 */
+  border-radius: 20px; /* 角の丸み */
+  box-shadow: 0 5px 14px rgba(0,0,0,1);
+}
+
+.block-style{
+    background-color: #d94646;
+    display: inline;  
+}
+
+.inline-style{
+    background-color: #facc15;  
+    display: block; 
+}
+
+/* IDセレクタ */
+
+#text2{
+    color: #6fcf1c;
+    font-size: 30px;
+}
